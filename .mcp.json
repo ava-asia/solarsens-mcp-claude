@@ -2,7 +2,7 @@
   "mcpServers": {
     "solarsens": {
       "type": "http",
-      "url": "https://mcp.solarsens.co/mcp"
+      "url": "https://ops.solarsens.co/mcp"
     }
   }
 }
