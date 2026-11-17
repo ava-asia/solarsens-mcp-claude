@@ -6,10 +6,11 @@ Skills that guide common checks, and a setup Skill.
 
 ## What the plugin does
 
-- Connects Claude to one remote MCP server, `https://mcp.solarsens.co/mcp`,
+- Connects Claude to one remote MCP server, `https://ops.solarsens.co/mcp`,
   over Streamable HTTP. There is no local code, hook, or script in this plugin.
-- Signs you in with OAuth 2.1 (authorization code with PKCE) through the
-  SolarSENS MCP login. The plugin never sees or stores your SolarSENS password.
+- Signs you in with OAuth 2.1 (authorization code with PKCE) through
+  `avaasia.cloudflareaccess.com`, the Cloudflare sign-in page that AVA
+  operates. The plugin never sees or stores your SolarSENS password.
 - Reads only the Plants of the signed-in account. Every tool is read-only. The
   plugin cannot control equipment, acknowledge alarms, change configuration,
   or create work orders.
@@ -39,7 +40,8 @@ as missing, not as zero.
 ## Data handling
 
 The plugin sends your requests and the returned monitoring data between Claude
-and `mcp.solarsens.co` only. See the
+and `ops.solarsens.co` only. Sign-in goes through `avaasia.cloudflareaccess.com`.
+AVA operates both. See the
 [privacy policy](https://docs.solarsens.co/plugin/privacy/) and
 [terms](https://docs.solarsens.co/plugin/terms/). Support:
 <https://docs.solarsens.co/plugin/support/>.
