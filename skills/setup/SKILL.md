@@ -24,6 +24,7 @@ Setup is a short conversation, not a form. Write a few lines in each message and
 - Daily portfolio check (daily-portfolio-check): Use at the start of the day to find the Plants that need attention.
 - Alarm triage (alarm-triage): Use when a Plant has active alarms and you want to know what the device data shows.
 - Missing value check (missing-value-check): Use when a Plant value is blank, zero, old, or missing for one day.
+- Suspect value review (suspect-value-review): Use when a portfolio, Plant, or device value looks impossible, such as power at night or power with no voltage.
 
 ## Limits
 

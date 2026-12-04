@@ -1,8 +1,8 @@
 {
   "name": "solarsens-mcp",
   "displayName": "SolarSENS",
-  "version": "0.1.15",
-  "description": "Read-only access to authorized SolarSENS solar Plants and monitoring data, with five guided check Skills and a setup Skill.",
+  "version": "0.1.16",
+  "description": "Read-only access to authorized SolarSENS solar Plants and monitoring data, with six guided check Skills and a setup Skill.",
   "author": {
     "name": "AVA Asia Pte. Ltd.",
     "email": "support@solarsens.co",
