@@ -7,6 +7,8 @@ description: "Daily PR triage for one accessible Plant and one Plant-local day. 
 
 Use only the tools this server lists. Read-only.
 
+Before you start, check the requested dates. Include at most 7 days of five-minute data in a chat answer. For a longer range, use daily values when available and tell the user. Do not split the range into calls by day or device. If no tool can read the required values for the whole range in one call per Plant, ask the user to narrow the range. If the server lists submit_feedback, report the missing range tool with category missing_tool in that case. This report does not change Plant data.
+
 ## Procedure
 
 1. Find the Plant: search_plants if the user names one, else list_accessible_plants. Use only a returned Plant ID. If exactly one result name is the same as the user's Plant name (any letter case), use it. If the user gives only the end of a Plant code, for example P043 or PR043, and not a full code such as NORTH-P043: search with the digits only, for example 043. If codes with different prefixes contain those digits, show all of them and ask. No match: stop and say so. Several matches: ask the user. If a tool returns the FORBIDDEN error, stop and say so; do not try another Plant ID.
