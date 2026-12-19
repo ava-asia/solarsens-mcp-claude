@@ -7,6 +7,8 @@ description: "Trace a portfolio, Plant, or device value that looks wrong to the 
 
 Use only the tools this server lists. Read-only.
 
+Before you start, check the requested dates. Include at most 7 days of five-minute data in a chat answer. For a longer range, use daily values when available and tell the user. Do not split the range into calls by day or device. If no tool can read the required values for the whole range in one call per Plant, ask the user to narrow the range. If the server lists submit_feedback, report the missing range tool with category missing_tool in that case. This report does not change Plant data.
+
 ## Procedure
 
 1. Name the value: the metric, its unit, the time, and where the user saw it. For a portfolio value, call get_portfolio_dashboard with view site_overview, fields naming the matching column, sort by that column high to low, and limit 5. The top rows are the Plants that make up the value; state each Plant's value. If rowCount is less than total, say that some Plants have no row. For a Plant or device value, skip this step.
